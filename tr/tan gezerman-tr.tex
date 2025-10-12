@@ -1,0 +1,161 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{flushleft}
+    \begin{minipage}{0.7\textwidth}
+        {\LARGE \textbf{Tan Gezerman}} \\
+        \textbf{Yapay Zeka Mühendisi}\\
+        tangezerman@gmail.com  | +90 (554) 490 99 43 | Kadıköy, İstanbul \\
+        \url{https://gezerman.github.io} \\
+        \url{https://www.linkedin.com/in/tan-gezerman} \\
+        \url{https://github.com/gezerman}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.15\textwidth}
+        \includegraphics[width=1\linewidth]{Scan_1.jpeg}
+    \end{minipage}
+\end{flushleft}
+
+\vspace{5pt}
+
+\section{Eğitim}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bahçeşehir Üniversitesi}{İstanbul, Türkiye}
+      {Yapay Zeka Mühendisliği Lisans Programı (İngilizce)}{Eylül 2020 - Temmuz 2024}
+  \resumeSubHeadingListEnd
+
+\section{Deneyim}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Yapay Zeka Mühendisliği Stajyeri}{Mart 2025 -- Haziran 2025}
+      {Blusense AI}{Vancouver, BC (Uzaktan)}
+      \resumeItemListStart
+        \resumeItem{Sivilce türü tespiti için \textbf{YOLO} modellerini eğiterek \textbf{mAP50: 85.5\%, precision: 84.9\%, recall: 81.3\%} başarı sağladım.}
+        \resumeItem{MRD1-2 ve EAR değerlerini ölçmek için \textbf{milimetre hassasiyetinde} görüntü meta verilerini kullanan hassas bir ölçüm sistemi tasarladım.}
+        \resumeItem{Düşük göz kapağı tespiti için \textbf{Flask tabanlı REST API} tasarlayıp Swagger dokümantasyonu ile deploy ettim.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Türkçe Veri Etiketleyici}{Kasım 2024 -- Halen}
+      {Outlier AI}{Uzaktan}
+      \resumeItemListStart
+        \resumeItem{Türkçe lokalizasyonu geliştirmek için LLM \textbf{promptları (lisans seviyesinde matematik problemleri dahil)} hazırladım.}
+        \resumeItem{Model yanıtlarını değerlendirip kalite standartlarına uygun hale getirdim.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Stajyer}{Temmuz 2023 -- Ağustos 2023}
+      {Mitsubishi Electric}{Ümraniye, İstanbul}
+      \resumeItemListStart
+        \resumeItem{\textbf{OpenCV} ve \textbf{Melfa Basic} kullanarak sunucu-robot iletişimi ile kağıt üzerinde labirent çözme demo uygulaması geliştirdim.}
+        \resumeItem{Endüstriyel robotlar ile uygulamalı deneyim kazandım ve şirket dokümantasyonuna katkıda bulundum.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projeler}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{VGG-16 U-Net ile Doku Maskesi Üretimi} $|$ \emph{Python, PyTorch, Gradio}}{\href{https://huggingface.co/spaces/tangezerman/U-net-Tissue-Mask-Generation}{Link}}
+      \resumeItemListStart
+        \resumeItem{Histopatoloji patch tabanlı segmentasyon için \textbf{Imagenet} ağırlıkları ile VGG-16 U-Net uyguladım.}
+        \resumeItem{\textbf{96\% piksel doğruluğu} ve \textbf{95\% IoU} başarı sağladım.}
+        \resumeItem{Hugging Face Spaces üzerinde \textbf{demo} ve \textbf{290 GB+} görüntüden oluşan veri setini yayınladım.}
+        \resumeItem{Patch oluşturmayı multiprocessing ile \textbf{\%50 daha hızlı} hale getirdim.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Kredi Geri Ödeme Tahmini} $|$ \emph{Python, MLflow, XGBoost, Random Forest}}{\href{https://github.com/tangezerman/Loan-return-prediction}{Link}}
+      \resumeItemListStart
+        \resumeItem{Exploratory data analysis, preprocessing ve MLflow ile hiperparametre optimizasyonu yaptım.}
+        \resumeItem{Algoritmaları karşılaştırdım; en iyi sonuç: \textbf{ROC AUC 93.7\%, Doğruluk 86.9\%, Precision 86.2\%}.}
+        \resumeItem{Test sunucusunda REST API entegrasyonu ile dağıtıldı.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Radyoloji Öğrencileri için Chatbot (Llama 2)} $|$ \emph{PEFT, RAG, Streamlit, Docker}}{}
+      \resumeItemListStart
+        \resumeItem{Radyoloji alanı için \textbf{LoRA} ile quantized LLama 2 eğitildi.}
+        \resumeItem{ChromaDB ile \textbf{RAG} uygulandı ve Streamlit arayüzü üstünden deploy ettim.}
+        \resumeItem{Hugging Face Spaces üzerinde \textbf{Docker} konteyneri olarak deploy ettim.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Teknik Yetenekler}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Diller}{: Türkçe (Ana Dil), İngilizce (Profesyonel)} \\
+     \textbf{Programlama}{: Python, R, C++} \\
+     \textbf{Kütüphaneler/Frameworkler}{: PyTorch, TensorFlow, OpenCV, Scikit-learn, Numpy, Pandas, Apache Airflow, LangChain, Matplotlib, Mediapipe, Polars} \\
+     \textbf{Beceriler}{: Keşifsel Veri Analizi, Transfer Learning, Makine Öğrenimi, SQL, MongoDB, Prompt Mühendisliği, ETL Pipelineleri, OOP, ComfyUI, Automatic 1111} \\
+     \textbf{Sertifikalar}{: Google Data Analytics Professional, Datacamp Biomedical Image Analysis in Python, IBM Machine Learning with Python}
+    }}
+ \end{itemize}
+
+\end{document}
